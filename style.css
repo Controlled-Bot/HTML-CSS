@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    color: black;
+    font-family: "Cardo", serif;
+    text-align: center;
+}
+
+hr {
+    border: dotted #54545442 6px;
+    border-bottom: none;
+    width: 4%;
+    margin: 100px auto;
+}
+
+.top-container {
+    background-color: #fffaf4;
+    position: relative;
+    padding-top: 100px;
+}
+
+.berg {
+    height: 500px;
+}
+
+.ueberschrift {
+    font-family: "Parisienne", cursive;
+}
+
+.student {
+    padding-top: 30px;
+}
+
+.middle-container {
+    position: relative;
+    background-color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.lebenslauf {
+    padding-top: 100px;
+    height: 200px;
+    border-radius: 40%;
+}
+
+.vorstellung {
+    padding-top: 50px;
+    color: #545454;
+}
+
+.beschreibung {
+    padding-top: 50px;
+}
+
+.fähigkeiten {
+    color: #545454;
+}
+
+.skills {
+    padding-top: 50px;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+    grid-template-rows: repeat(1, 1fr);
+    width: 50%;
+    text-align: left;
+    margin: 100px auto 0 auto;
+    row-gap: 2rem;
+}
+
+.bottom-container {
+    color: #545454;
+    padding-bottom: 50px;
+}
+
+.infos {
+    padding-top: 50px;
+}
+
+.erwerben {
+    padding-top: 50px;
+}
+
+.interessen {
+    padding-top: 50px;
+}
+
+.kontakt {
+    padding-top: 50px;
+}
+
+.button {
+    background-color: black;
+    color: white;
+    border-radius: 20%;
+}
+
+a {
+    color: white;
+}
+
+.footer {
+    background-color: #fffaf4;
+    padding: 50px 0 20px;
+    color: #545454;
+}
+
+.footer-link {
+    color: #545454;
+}
